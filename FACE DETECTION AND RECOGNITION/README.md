@@ -17,7 +17,7 @@ embeddings_recognizer.py -> optional deep-embedding backend (FaceNet/ArcFace-sty
 
 **Detection** — two interchangeable backends:
 | Method | How it works | Pros | Cons |
-|---|---|---|---|
+|   ---  |---|---|---|
 | `haar` | Haar cascade classifier (Viola-Jones), bundled with OpenCV | Zero setup, fast on CPU | More false positives, weaker on angled faces / poor lighting |
 | `dnn`  | SSD detector with a ResNet-10 backbone (Caffe model) | Much more robust to pose/lighting | Needs a one-time ~10MB model download |
 
